@@ -1,0 +1,17 @@
+{
+  "20": {
+    "input": 20,
+    "output": 20.5,
+    "improvement": 0.5
+  },
+  "10": {
+    "input": 10,
+    "output": 11.9,
+    "improvement": 1.9
+  },
+  "5": {
+    "input": 5,
+    "output": 8.2,
+    "improvement": 3.2
+  }
+}
